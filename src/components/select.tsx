@@ -26,7 +26,7 @@ const StyledSelect = styled.div`
     color: #000;
     outline: none;
     appearance: none; /* Hide the default arrow */
-    background-image: url('/src/assets/arrow.svg');
+    background-image: url("/arrow.svg");
     background-repeat: no-repeat;
     background-position: right 12px center;
     cursor: pointer;
