@@ -13,7 +13,7 @@ const defaultProfile: UserProps = {
   favoriteCharacter: "Elsa",
   favoriteRide: "Space Mountain",
   favoriteMovie: "Moana",
-  favoriteThemePark: "Walt Disney World",
+  favoriteThemePark: "WDW",
   lastUpdated: "May 20th, 2024",
 };
 
