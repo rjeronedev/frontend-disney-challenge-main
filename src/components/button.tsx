@@ -8,6 +8,7 @@ const StyledButton = styled.span<{
   display: inline-block;
 
   a, button {
+    display: inline-block;
     box-shadow: ${props => props.$variant === "secondary" ? "none" : "0 4px 4px 0 rgba(5, 69, 83, 0.24)"};
     background-color: ${props => props.$variant === "secondary" ? theme.light : theme.accent};
     border: 1px solid ${theme.accent};
@@ -37,6 +38,7 @@ interface ButtonProps {
   href?: string;
   label?: string;
   variant?: "primary" | "secondary";
+  type?: 'submit'
 }
 
 /* 
@@ -49,7 +51,8 @@ const Button = ({
   onClick,
   href,
   label,
-  variant = "primary"
+  variant = "primary",
+  type
 }: ButtonProps) => {
   let content = null;
 
@@ -59,7 +62,7 @@ const Button = ({
   } 
   
   // IF CLICK IS PROVIDED CREATE BUTTON
-  if(onClick) {
+  if(onClick || type === 'submit') {
     content = <button onClick={onClick}>{label}</button>;
   }
 

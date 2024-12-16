@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { NavLink, useNavigate, useLocation } from "react-router";
+import { NavLink, useNavigate, useLocation, useParams } from "react-router";
 import styled from "styled-components";
 import theme from "../constants/theme";
 import DisneyLogo from "../assets/disney-logo.svg";
@@ -66,8 +66,9 @@ const StyledTopbar = styled.header`
 */
 const Topbar = () => {
   const navigate = useNavigate();
+  const { query } = useParams();
   const location = useLocation();
-  const [searchQuery, setSearchQuery] = useState('');
+  const [searchQuery, setSearchQuery] = useState(query || '');
   const isResultsPage = location.pathname.includes("/results");
 
   // WATCH FOR CHANGES IN LOCATION, CLEAR SEARCH INPUT IF NOT ON RESULTS PAGE

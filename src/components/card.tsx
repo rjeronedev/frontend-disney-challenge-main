@@ -59,7 +59,11 @@ const StyledCard = styled.figure`
     width: 100%;
     overflow: hidden;
     text-overflow: ellipsis;
-    white-space: nowrap;
+    white-space: normal; /* Allow wrapping */
+    display: -webkit-box; /* Required for multi-line ellipsis */
+    -webkit-line-clamp: 2; /* Limit to two lines */
+    -webkit-box-orient: vertical;
+    text-indent: 8px; /* Indent the first line */
   }
 
   a {
