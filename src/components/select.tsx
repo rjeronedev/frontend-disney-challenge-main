@@ -28,7 +28,7 @@ const StyledSelect = styled.div`
     appearance: none; /* Hide the default arrow */
     background-image: url("/arrow.svg");
     background-repeat: no-repeat;
-    background-position: right 12px center;
+    background-position: right 6px center;
     cursor: pointer;
 
     &:focus {
