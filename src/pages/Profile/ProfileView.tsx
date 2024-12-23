@@ -3,9 +3,10 @@ import Button from "../../components/button";
 import VStack from "../../components/vstack";
 import themeParks from "../../constants/themeParks";
 import { calculateAge } from "../../utils/date";
+import { UserProps } from "../../definitions/user";
 
 export interface ProfileViewProps {
-  profile: any;
+  profile: UserProps;
   onEdit: () => void;
 }
 

@@ -15,7 +15,7 @@ import { UserProps } from "../../definitions/user";
 export interface ProfileEditorProps {
   profile: UserProps;
   onCancel: () => void;
-  onSave: (updatedProfile: any) => void;
+  onSave: (updatedProfile: UserProps) => void;
 }
 
 // STYLED COMPONENTS

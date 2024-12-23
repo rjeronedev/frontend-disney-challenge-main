@@ -5,6 +5,7 @@ import LoadingIndicator from "../components/loading-indicator";
 import Button from "../components/button";
 import { useParams } from "react-router";
 import VStack from "../components/vstack";
+import { CharacterProps } from "../definitions/character";
 
 // STYLED COMPONENTS
 const StyledCharacter = styled.div`
@@ -98,7 +99,7 @@ const StyledCharacter = styled.div`
  */
 const Character = () => {
   const { id } = useParams(); // Retrieve the character ID from the route parameters
-  const [characterDetails, setCharacterDetails] = useState<any | null>(null); // State to hold character details
+  const [characterDetails, setCharacterDetails] = useState<CharacterProps | null>(null); // State to hold character details
   const [loading, setLoading] = useState(true); // State to track loading status
   const [error, setError] = useState<string | null>(null); // State to track errors
 
